@@ -1,0 +1,21 @@
+[project]
+name = "chess-fit-predict"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+
+]
+
+[dependency-groups]
+backend = [
+    "chess>=1.11.2",
+    "fastapi>=0.118.0",
+    "pydantic>=2.12.0",
+    "streamlit>=1.50.0",
+    "uvicorn>=0.37.0",
+]
+frontend = [
+    "python-chess>=1.999",
+    "requests>=2.32.5",
+    "streamlit>=1.50.0",
+]
