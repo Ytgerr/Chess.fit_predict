@@ -34,7 +34,6 @@ async def predict_move(request: FenRequest):
             raise HTTPException(status_code=400, detail="Нет легальных ходов")
 
         x = fen_to_tensor(fen).unsqueeze(0).to(device)
-
         with torch.no_grad():
             logits = model(x)
             mask = build_legal_mask([fen], move2ind, device=device)
